@@ -104,6 +104,11 @@ img {
   .br-desktop { display: inline; }
 }
 
+/* ----- Élément visible seulement sur téléphone (mobile-only) ----- */
+@media (min-width: 48rem) {
+  .mobile-only { display: none; }
+}
+
 /* ----- Petits utilitaires d'alignement ----- */
 .text-center { text-align: center; }
 
