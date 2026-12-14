@@ -95,6 +95,15 @@ img {
   border: 0;
 }
 
+/* ----- Retour à la ligne forcé seulement sur ordinateur (br-desktop) ou téléphone (br-mobile) ----- */
+.br-mobile { display: inline; }
+.br-desktop { display: none; }
+
+@media (min-width: 48rem) {
+  .br-mobile { display: none; }
+  .br-desktop { display: inline; }
+}
+
 /* ----- Petits utilitaires d'alignement ----- */
 .text-center { text-align: center; }
 
