@@ -102,11 +102,6 @@ indique de quelle section il s'agit.
 **Pense aussi à :** le titre de l'onglet (`<title>`) et la description pour Google
 (`<meta name="description">`) tout en haut de chaque page.
 
-### Rubriques « à venir » de l'accueil
-Sur `index.html`, les cartes Actualités, Témoignages et Galerie contiennent un
-paragraphe `Plus de contenu à venir...` (classe `placeholder-note`).
-Quand tu as le contenu, remplace-le ou supprime ce paragraphe.
-
 ---
 
 ## 4. Changer ou ajouter une image
