@@ -691,3 +691,76 @@
   background: var(--color-terracotta-soft);
   color: var(--color-error);
 }
+
+/* ----- Page Actualité (article façon newsletter) ----- */
+/* Bloc de texte : même largeur que le reste de la section, aligné à gauche */
+.article {
+  text-align: left;
+}
+
+/* Titre de section centré */
+.section-heading {
+  text-align: center;
+}
+
+/* Groupe de photos : les visages restent dans le cadre (haut de l'image) */
+.photos {
+  margin-top: var(--space-md);
+}
+
+/* Photos juste sous un texte : un peu plus d'air */
+.article + .photos {
+  margin-top: var(--space-lg);
+}
+
+/* Phrase sous un groupe de photos */
+.products-note {
+  margin-top: var(--space-md);
+}
+
+.photos .gallery-item img {
+  object-position: center 25%;
+}
+
+/* Deux photos seulement : un peu plus hautes pour ne pas trop les recadrer */
+.photos--pair .gallery-item {
+  height: 20rem;
+}
+
+/* Grand bloc de texte posé dans une carte, avec ses photos */
+.front {
+  margin-top: var(--space-md);
+  text-align: center;
+}
+
+.front p {
+  max-width: var(--max-width-text);
+  margin-inline: auto;
+}
+
+.coops {
+  margin: var(--space-md) 0;
+  text-align: center;
+}
+
+/* Phrase de remerciement mise en valeur */
+.pull-quote {
+  margin: var(--space-lg) 0 var(--space-sm);
+  font-family: var(--font-title);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--color-brown);
+}
+
+/* Carte d'appel au don en fin de page */
+.cta-card {
+  margin-top: var(--space-lg);
+  text-align: center;
+}
+
+/* Le bouton suit directement la phrase (seule la marge normale du paragraphe les sépare) */
+.cta-card .section-actions {
+  margin-top: 0;
+}

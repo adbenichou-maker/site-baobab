@@ -14,6 +14,7 @@ site-baobab/
 ├─ index.html                      Accueil
 ├─ notre-equipe.html               Nous connaître > Notre équipe
 ├─ notre-histoire.html             Nous connaître > Notre histoire
+├─ notre-actualite.html            Nous connaître > Notre actualité (article façon newsletter)
 ├─ insecurite-alimentaire.html     Nos actions > Insécurité alimentaire
 ├─ insertion-professionnelle.html  Nos actions > Insertion professionnelle
 ├─ numerique-pour-tous.html        Nos actions > Numérique pour tous
@@ -240,6 +241,7 @@ classes qui existent déjà. Voici les principales.
 | Tableau | `insertion-professionnelle.html` (`data-table`) |
 | Graphique en barres | `insertion-professionnelle.html` (`chart-…`) |
 | Galerie de photos | `insecurite-alimentaire.html` (`gallery-item`) |
+| Article avec photos et appel au don | `notre-actualite.html` (`article`, `photos`, `cta-card`) |
 | Liste d'étapes numérotées | `insecurite-alimentaire.html` (`competence-item`) |
 | Cartes « bilan » vert / terracotta | `insecurite-alimentaire.html` (`bilan-success`, `bilan-failure`) |
 | Formulaire | `contact.html` |
