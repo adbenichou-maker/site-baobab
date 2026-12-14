@@ -45,11 +45,6 @@
   box-shadow: var(--shadow-sm);
 }
 
-/* Titre h2 d'une carte posée directement dans une grille */
-.grid > .card > h2 {
-  font-size: var(--text-xl);
-}
-
 /* Carte posée à l'intérieur d'une autre carte */
 .card--inset {
   background: var(--color-cream);
@@ -100,13 +95,6 @@
   margin: 0 auto;
   font-size: var(--text-lg);
   line-height: 1.8;
-}
-
-/* Rubrique dont le contenu n'est pas encore écrit */
-.placeholder-note {
-  margin: var(--space-sm) 0 0;
-  font-style: italic;
-  color: var(--color-muted);
 }
 
 .image-container {
