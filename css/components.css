@@ -722,9 +722,16 @@
   object-position: center 25%;
 }
 
-/* Deux photos seulement : un peu plus hautes pour ne pas trop les recadrer */
-.photos--pair .gallery-item {
+/* Une ou deux photos seulement : un peu plus hautes pour ne pas trop les recadrer */
+.photos--pair .gallery-item,
+.photos--single .gallery-item {
   height: 20rem;
+}
+
+/* Une seule photo : centrée, de largeur raisonnable */
+.photos--single {
+  max-width: 30rem;
+  margin-inline: auto;
 }
 
 /* Grand bloc de texte posé dans une carte, avec ses photos */
